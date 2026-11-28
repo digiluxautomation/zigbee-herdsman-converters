@@ -63,7 +63,7 @@
         "rimraf": "^6.0.1",
         "ts-morph": "^27.0.0",
         "tsc-watch": "^7.2.0",
-        "typescript": "^5.9.2",
+        "typescript": "^7.0.2",
         "vitest": "^3.1.1"
     },
     "pnpm": {
