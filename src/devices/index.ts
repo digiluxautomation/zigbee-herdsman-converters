@@ -60,6 +60,7 @@ import {definitions as datek} from "./datek";
 import {definitions as dawonDns} from "./dawon_dns";
 import {definitions as develco} from "./develco";
 import {definitions as digi} from "./digi";
+import {definitions as digilux} from "./digilux";
 import {definitions as directSigns} from "./direct_signs";
 import {definitions as diyruz} from "./diyruz";
 import {definitions as dlink} from "./dlink";
@@ -412,6 +413,7 @@ const definitions: DefinitionWithExtend[] = [
     ...dawonDns,
     ...develco,
     ...digi,
+    ...digilux,
     ...directSigns,
     ...diyruz,
     ...dlink,
