@@ -191,6 +191,7 @@ describe("Digilux", () => {
             endpoints: [{ID: 1, inputClusters: ["genOnOff", "genLevelCtrl", "lightingColorCtrl"]}],
         });
         const uncachedEp1 = uncachedDevice.getEndpoint(1);
+        uncachedEp1.write = vi.fn();
         await colorTempTz.convertSet(uncachedEp1, "color_temp", "coolest", makeTzMeta(def, {color_temp: "coolest"}));
         expect(uncachedEp1.command).toHaveBeenCalledWith(
             "lightingColorCtrl",
