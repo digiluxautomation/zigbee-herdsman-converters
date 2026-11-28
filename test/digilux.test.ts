@@ -174,9 +174,7 @@ describe("Digilux", () => {
         await stateTz.convertGet(ep2, "position", makeTzMeta(def, {}));
         expect(ep2.read).not.toHaveBeenCalled();
 
-        await expect(stateTz.convertGet(ep1, "tilt", makeTzMeta(def, {}))).rejects.toThrow(
-            "No GET implementation for key 'tilt' on endpoint 1",
-        );
+        await expect(stateTz.convertGet(ep1, "tilt", makeTzMeta(def, {}))).rejects.toThrow("No GET implementation for key 'tilt' on endpoint 1");
 
         await colorTempTz.convertSet(ep1, "color_temp", 300, makeTzMeta(def, {state: "ON", color_temp: 300}));
         expect(ep1.command).toHaveBeenCalledWith(
@@ -208,11 +206,7 @@ describe("Digilux", () => {
             expect.anything(),
         );
         await colorTempStartupTz.convertSet(uncachedEp1, "color_temp_startup", "previous", makeTzMeta(def, {color_temp_startup: "previous"}));
-        expect(uncachedEp1.write).toHaveBeenCalledWith(
-            "lightingColorCtrl",
-            {startUpColorTemperature: 65535},
-            expect.anything(),
-        );
+        expect(uncachedEp1.write).toHaveBeenCalledWith("lightingColorCtrl", {startUpColorTemperature: 65535}, expect.anything());
     });
 
     it("configures standard vs DALI reporting intervals and reads colorTemperature", async () => {
