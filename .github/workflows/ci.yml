@@ -33,7 +33,7 @@ jobs:
           mkdir -p release
           pnpm pack --pack-destination ./release
       - name: Upload tarball artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zigbee-herdsman-converters-tgz
           path: release/*.tgz
